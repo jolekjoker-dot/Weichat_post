@@ -1,0 +1,23 @@
+{
+    "agent_name": "Cover Image Generator",
+    "version": "2.0",
+    "description": "生成公众号封面图和内容图：通过HTML模板 + Playwright截图，输出封面PNG和内容图PNG（亮点图、技术栈图、对比图）",
+    "config": {
+        "width": 900,
+        "height": 383,
+        "bg_color": "#F5F0E8",
+        "text_color": "#1B2A4A",
+        "accent_color": "#F5F0E8",
+        "github_font_size": "96px",
+        "project_font_size": "26px",
+        "tag_font_size": "18px",
+        "bullet": "◆",
+        "chrome_executable": "",
+        "content_width": 800,
+        "content_height": 600,
+        "content_bg_color": "#FFFFFF",
+        "content_text_color": "#1a1a2e",
+        "content_accent_color": "#4361ee",
+        "content_accent_light": "#eef1ff"
+    }
+}

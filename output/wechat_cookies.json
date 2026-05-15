@@ -1,0 +1,142 @@
+[
+  {
+    "name": "ua_id",
+    "value": "8Hcrkmh2XLAVnbbWAAAAAONPlH_Op39wlQYMbkgEvLw=",
+    "domain": "mp.weixin.qq.com",
+    "path": "/",
+    "expires": 1813060121.318701,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_clck",
+    "value": "rg7bq|1|g5y|0",
+    "domain": ".qq.com",
+    "path": "/",
+    "expires": 1810004693,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "wxuin",
+    "value": "78468692295892",
+    "domain": "mp.weixin.qq.com",
+    "path": "/",
+    "expires": 1813028694.367463,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "uuid",
+    "value": "45141542430b2aad6d3063b472458a2b",
+    "domain": "mp.weixin.qq.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "rand_info",
+    "value": "CAESIGYVYdJQE7oExycFOvDNWYp0gFvsZ1OB9iJHoI/IyL00",
+    "domain": "mp.weixin.qq.com",
+    "path": "/",
+    "expires": 1778845724,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "slave_bizuin",
+    "value": "3099251098",
+    "domain": "mp.weixin.qq.com",
+    "path": "/",
+    "expires": 1778845724,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "data_bizuin",
+    "value": "3099251098",
+    "domain": "mp.weixin.qq.com",
+    "path": "/",
+    "expires": 1778845724,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "bizuin",
+    "value": "3099251098",
+    "domain": "mp.weixin.qq.com",
+    "path": "/",
+    "expires": 1778845724,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "data_ticket",
+    "value": "LT0xY2EnAsH+XoE+rhF5pusH127JYas4QIcxk6KGx4VdSoDVPfJ/nFw9U4M8i876",
+    "domain": "mp.weixin.qq.com",
+    "path": "/",
+    "expires": 1778845724,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "slave_sid",
+    "value": "N1V0SVlaaDR3YUMzYTVxOWFadlhkQUVhdzJFYXd5eUZHamJaT2hwaTg4cndmbEdQN0pXRmIzQU11bmdyWGFTbGNrM3Bad2xXcU5ldUtpR1QyOEpsMEZkY0lkbTd3ZENlWVpUWXVGdXo4X3VpSnBXam00VGxiWG1MOTlHTlZXWXhSNlUyN2J1ZWtQdnpqNVBG",
+    "domain": "mp.weixin.qq.com",
+    "path": "/",
+    "expires": 1778845724,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "slave_user",
+    "value": "gh_afaaf49d3948",
+    "domain": "mp.weixin.qq.com",
+    "path": "/",
+    "expires": 1778845724,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "xid",
+    "value": "ab18426b3f83cdc57abda8d5e0d912eb",
+    "domain": "mp.weixin.qq.com",
+    "path": "/",
+    "expires": 1813028710.253453,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "mm_lang",
+    "value": "zh_CN",
+    "domain": "mp.weixin.qq.com",
+    "path": "/",
+    "expires": 1813028710.253505,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_clsk",
+    "value": "n2rggy|1778500126448|8|1|mp.weixin.qq.com/weheat-agent/payload/record",
+    "domain": ".qq.com",
+    "path": "/",
+    "expires": 1778586526,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

@@ -1,0 +1,422 @@
+{
+  "root": {
+    "tag": "body",
+    "id": "",
+    "className": "zh_CN weui-desktop-page_simple page_appmsg_new weui-desktop-web1",
+    "text": "//上报测速 --css加载完成点\n  window._points&&(window._points[1]=+new Date());\n                                                                                              图片 \n      本地上传\n       从图片库选择 微信扫码上传 A",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1274,
+      "height": 1481
+    },
+    "outerHTML": "<body class=\"zh_CN weui-desktop-page_simple page_appmsg_new weui-desktop-web1\">      <div class=\"mp-head\" id=\"header\">        <link href=\"https://res.wx.qq.com/mpres/zh_CN/htmledition/js/web1_web2_common~accusation/accuse_info~ad_system/client~ad_system/client_bill~ad_system/client_pay~~web1_web2_common.92669956.css\" rel=\"stylesheet\"><link href=\"https://res.wx.qq.com/mpres/zh_CN/htmledition/js/web1_web2_common~advanced/menuSetting~bizpage/list~cardticket/member_message~discuss/list~discuss/li~web1_web2_common.92669995.css\" rel=\"stylesheet\"><link href=\"https://res.wx.qq.com/mpres/zh_CN/htmledition/js/default~advanced/menuSetting~bizpage/list~cardticket/member_message~discuss/list~discuss/list_latest~default.92667938.css\" rel=\"stylesheet\"><link href=\"https://res.wx.qq.com/mpres/zh_CN/htmledition/js/layout/base/head-box-simple.92668801.css\" rel=\"stylesheet\"><script type=\"text/javascript\">\n  //上报测速 --css加载完成点\n  window._points&&(window._points[1]=+new Date());\n</script><div class=\"weui-desk"
+  },
+  "agreementText": null,
+  "agreementAncestors": [],
+  "checkboxCandidates": [
+    {
+      "tag": "input",
+      "id": "",
+      "className": "weui-desktop-switch__input js_original_apply js_ori_setting_checkbox",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input class=\"weui-desktop-switch__input js_original_apply js_ori_setting_checkbox\" type=\"checkbox\" style=\"display: none;\">"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "weui-desktop-switch__input js_original_apply js_ori_setting_checkbox",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input class=\"weui-desktop-switch__input js_original_apply js_ori_setting_checkbox\" type=\"checkbox\" style=\"display: none;\">"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "weui-desktop-switch__input js_reward_setting_checkbox",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input class=\"weui-desktop-switch__input js_reward_setting_checkbox\" type=\"checkbox\" style=\"display: none;\">"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "weui-desktop-switch__input js_gongyi_setting_checkbox",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input class=\"weui-desktop-switch__input js_gongyi_setting_checkbox\" type=\"checkbox\" style=\"display: none;\">"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "weui-desktop-switch__input js_reward_setting",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input type=\"checkbox\" class=\"weui-desktop-switch__input js_reward_setting\" style=\"display: none;\">"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "weui-desktop-switch__input js_interaction_setting",
+      "text": "",
+      "rect": {
+        "x": -9576,
+        "y": 1175,
+        "width": 13,
+        "height": 13
+      },
+      "outerHTML": "<input type=\"checkbox\" class=\"weui-desktop-switch__input js_interaction_setting\" checked=\"checked\">"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "frm_checkbox js_danmu js_field",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input type=\"checkbox\" class=\"frm_checkbox js_danmu js_field\" checked=\"\">"
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "className": "setting-group__content setting-group__checkbox-wrp",
+      "text": "合集\n                    \n                      未添加\n                      icon\n                    \n                  \n                \n\n                \n                \n\n                \n             ",
+      "rect": {
+        "x": 518,
+        "y": 1241,
+        "width": 578,
+        "height": 138
+      },
+      "outerHTML": "<div class=\"setting-group__content setting-group__checkbox-wrp\">\n                <!-- BEGIN 弹幕 -->\n                <!-- \n                <div id=\"js_danmu_area\" class=\"setting-group__checkbox-item\">\n                  <label class=\"frm_checkbox_label\" for=\"\">\n                    <input type=\"checkbox\" class=\"frm_checkbox js_danmu js_field\" checked>\n                    <span class=\"lbl_content js_danmu_text\">弹幕</span>\n                    <div class=\"allow_click_opr js_danmu_allow_click\">\n                      <span class=\"lbl_content_after lbl_content_desc js_danmu_setting_text\" style=\"display: none;\"></span>\n                      <i class=\"lbl_content_after read-more__icon__more\">icon</i>\n                    </div>\n                  </label>\n                </div>\n                 -->\n                <!-- END 弹幕 -->\n\n                <!-- BEGIN 合集 -->\n                <div id=\"js_article_tags_area\" class=\"setting-group__checkbox-item\" style=\"display: block;\">\n                  <label clas"
+    },
+    {
+      "tag": "div",
+      "id": "js_article_tags_area",
+      "className": "setting-group__checkbox-item",
+      "text": "合集\n                    \n                      未添加\n                      icon",
+      "rect": {
+        "x": 518,
+        "y": 1241,
+        "width": 578,
+        "height": 22
+      },
+      "outerHTML": "<div id=\"js_article_tags_area\" class=\"setting-group__checkbox-item\" style=\"display: block;\">\n                  <label class=\"frm_checkbox_label\">\n                    <input type=\"checkbox\" class=\"frm_checkbox js_article_tags\">\n                    <span class=\"lbl_content\">合集<span class=\"js_tipsIcon tips_icon\" style=\"height: 22.4px; display: inline-block;\"></span></span>\n                    <div class=\"allow_click_opr js_article_tags_label\">\n                      <span class=\"lbl_content_after lbl_content_desc js_article_tags_content\">未添加</span>\n                      <i class=\"lbl_content_after read-more__icon__more\">icon</i>\n                    </div>\n                  </label>\n                </div>"
+    },
+    {
+      "tag": "label",
+      "id": "",
+      "className": "frm_checkbox_label",
+      "text": "合集\n                    \n                      未添加\n                      icon",
+      "rect": {
+        "x": 518,
+        "y": 1241,
+        "width": 186,
+        "height": 22
+      },
+      "outerHTML": "<label class=\"frm_checkbox_label\">\n                    <input type=\"checkbox\" class=\"frm_checkbox js_article_tags\">\n                    <span class=\"lbl_content\">合集<span class=\"js_tipsIcon tips_icon\" style=\"height: 22.4px; display: inline-block;\"></span></span>\n                    <div class=\"allow_click_opr js_article_tags_label\">\n                      <span class=\"lbl_content_after lbl_content_desc js_article_tags_content\">未添加</span>\n                      <i class=\"lbl_content_after read-more__icon__more\">icon</i>\n                    </div>\n                  </label>"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "frm_checkbox js_article_tags",
+      "text": "",
+      "rect": {
+        "x": -13563,
+        "y": 1241,
+        "width": 13,
+        "height": 13
+      },
+      "outerHTML": "<input type=\"checkbox\" class=\"frm_checkbox js_article_tags\">"
+    },
+    {
+      "tag": "input",
+      "id": "video_dot_checkbox",
+      "className": "frm_checkbox video_dot_checkbox",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input type=\"checkbox\" class=\"frm_checkbox video_dot_checkbox\" name=\"\" id=\"video_dot_checkbox\">"
+    },
+    {
+      "tag": "input",
+      "id": "js_ad_back",
+      "className": "frm_checkbox js_ad_back",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input type=\"checkbox\" class=\"frm_checkbox js_ad_back\" name=\"\" id=\"js_ad_back\">"
+    },
+    {
+      "tag": "div",
+      "id": "js_article_url_area",
+      "className": "setting-group__checkbox-item js_url_area js_pay_hide_item",
+      "text": "原文链接\n                    \n                      \n                      未添加\n                      icon",
+      "rect": {
+        "x": 518,
+        "y": 1280,
+        "width": 578,
+        "height": 22
+      },
+      "outerHTML": "<div id=\"js_article_url_area\" class=\"setting-group__checkbox-item js_url_area js_pay_hide_item\">\n                  <label class=\"frm_checkbox_label\" for=\"\">\n                    <input type=\"checkbox\" class=\"frm_checkbox js_url_checkbox js_field\" name=\"source_url_checked\">\n                    <span class=\"lbl_content\">原文链接</span>\n                    <div class=\"allow_click_opr js_article_url_allow_click\">\n                      <span class=\"lbl_content_after lbl_content_desc lbl_content_desc_url article_url_setting\" style=\"display: none;\"></span>\n                      <span class=\"lbl_content_after lbl_content_desc lbl_content_desc_default\">未添加</span>\n                      <i class=\"lbl_content_after read-more__icon__more\">icon</i>\n                    </div>\n                  </label>\n                  <!-- <span class=\"frm_input_box\" style=\"display:none;\"><input type=\"text\" class=\"js_url frm_input js_field\" name=\"source_url\"></span>\n                  <span class=\"js_url_ban_wording\" sty"
+    },
+    {
+      "tag": "label",
+      "id": "",
+      "className": "frm_checkbox_label",
+      "text": "原文链接\n                    \n                      \n                      未添加\n                      icon",
+      "rect": {
+        "x": 518,
+        "y": 1280,
+        "width": 186,
+        "height": 22
+      },
+      "outerHTML": "<label class=\"frm_checkbox_label\" for=\"\">\n                    <input type=\"checkbox\" class=\"frm_checkbox js_url_checkbox js_field\" name=\"source_url_checked\">\n                    <span class=\"lbl_content\">原文链接</span>\n                    <div class=\"allow_click_opr js_article_url_allow_click\">\n                      <span class=\"lbl_content_after lbl_content_desc lbl_content_desc_url article_url_setting\" style=\"display: none;\"></span>\n                      <span class=\"lbl_content_after lbl_content_desc lbl_content_desc_default\">未添加</span>\n                      <i class=\"lbl_content_after read-more__icon__more\">icon</i>\n                    </div>\n                  </label>"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "frm_checkbox js_url_checkbox js_field",
+      "text": "",
+      "rect": {
+        "x": -13563,
+        "y": 1280,
+        "width": 13,
+        "height": 13
+      },
+      "outerHTML": "<input type=\"checkbox\" class=\"frm_checkbox js_url_checkbox js_field\" name=\"source_url_checked\">"
+    },
+    {
+      "tag": "div",
+      "id": "js_claim_source_area",
+      "className": "setting-group__checkbox-item",
+      "text": "创作来源\n                    \n                      \n                      未添加\n                      icon",
+      "rect": {
+        "x": 518,
+        "y": 1318,
+        "width": 578,
+        "height": 22
+      },
+      "outerHTML": "<div id=\"js_claim_source_area\" class=\"setting-group__checkbox-item\">\n                  <label class=\"frm_checkbox_label claim_source_label_wrapper\" for=\"\">\n                    <div class=\"js_claim_source_label\" style=\"display: none;\"></div>\n                    <input type=\"checkbox\" class=\"frm_checkbox js_claim_source\" name=\"claim_source\">\n                    <span class=\"lbl_content\">创作来源<span class=\"js_tipsIcon tips_icon\" style=\"height: 22.4px\"></span></span>\n                    <div class=\"allow_click_opr js_claim_source_desc\">\n                      <span class=\"lbl_content_after lbl_content_desc js_claim_source_selected\" style=\"display: none;\"></span>\n                      <span class=\"lbl_content_after lbl_content_desc lbl_content_desc_default\">未添加</span>\n                      <i class=\"lbl_content_after read-more__icon__more\">icon</i>\n                    </div>\n                  </label>\n                </div>"
+    },
+    {
+      "tag": "label",
+      "id": "",
+      "className": "frm_checkbox_label claim_source_label_wrapper",
+      "text": "创作来源\n                    \n                      \n                      未添加\n                      icon",
+      "rect": {
+        "x": 518,
+        "y": 1318,
+        "width": 194,
+        "height": 22
+      },
+      "outerHTML": "<label class=\"frm_checkbox_label claim_source_label_wrapper\" for=\"\">\n                    <div class=\"js_claim_source_label\" style=\"display: none;\"></div>\n                    <input type=\"checkbox\" class=\"frm_checkbox js_claim_source\" name=\"claim_source\">\n                    <span class=\"lbl_content\">创作来源<span class=\"js_tipsIcon tips_icon\" style=\"height: 22.4px\"></span></span>\n                    <div class=\"allow_click_opr js_claim_source_desc\">\n                      <span class=\"lbl_content_after lbl_content_desc js_claim_source_selected\" style=\"display: none;\"></span>\n                      <span class=\"lbl_content_after lbl_content_desc lbl_content_desc_default\">未添加</span>\n                      <i class=\"lbl_content_after read-more__icon__more\">icon</i>\n                    </div>\n                  </label>"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "frm_checkbox js_claim_source",
+      "text": "",
+      "rect": {
+        "x": -13563,
+        "y": 1318,
+        "width": 13,
+        "height": 13
+      },
+      "outerHTML": "<input type=\"checkbox\" class=\"frm_checkbox js_claim_source\" name=\"claim_source\">"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "frm_checkbox js_open_underline",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input type=\"checkbox\" class=\"frm_checkbox js_open_underline\" name=\"underline\">"
+    },
+    {
+      "tag": "div",
+      "id": "js_not_recommend_area",
+      "className": "setting-group__checkbox-item",
+      "text": "平台推荐\n                    \n                      \n                      已开启\n                      icon",
+      "rect": {
+        "x": 518,
+        "y": 1356,
+        "width": 578,
+        "height": 22
+      },
+      "outerHTML": "<div id=\"js_not_recommend_area\" class=\"setting-group__checkbox-item\" style=\"\">\n                  <label class=\"frm_checkbox_label not_recommend_checkbox_label\" for=\"\">\n                    <input type=\"checkbox\" class=\"frm_checkbox js_not_recommend\" name=\"not_recommend\">\n                    <span class=\"lbl_content\">平台推荐<span class=\"js_tipsIcon tips_icon\" style=\"height: 22.4px\"></span></span>\n                    <div class=\"allow_click_opr js_not_recommend_desc\">\n                      <span class=\"lbl_content_after lbl_content_desc reverse_color js_not_recommend_tips\"></span>\n                      <span class=\"lbl_content_after lbl_content_desc reverse_color lbl_content_desc_default\">已开启</span>\n                      <i class=\"lbl_content_after read-more__icon__more reverse_color\">icon</i>\n                    </div>\n                  </label>\n                </div>"
+    },
+    {
+      "tag": "label",
+      "id": "",
+      "className": "frm_checkbox_label not_recommend_checkbox_label",
+      "text": "平台推荐\n                    \n                      \n                      已开启\n                      icon",
+      "rect": {
+        "x": 518,
+        "y": 1356,
+        "width": 186,
+        "height": 22
+      },
+      "outerHTML": "<label class=\"frm_checkbox_label not_recommend_checkbox_label\" for=\"\">\n                    <input type=\"checkbox\" class=\"frm_checkbox js_not_recommend\" name=\"not_recommend\">\n                    <span class=\"lbl_content\">平台推荐<span class=\"js_tipsIcon tips_icon\" style=\"height: 22.4px\"></span></span>\n                    <div class=\"allow_click_opr js_not_recommend_desc\">\n                      <span class=\"lbl_content_after lbl_content_desc reverse_color js_not_recommend_tips\"></span>\n                      <span class=\"lbl_content_after lbl_content_desc reverse_color lbl_content_desc_default\">已开启</span>\n                      <i class=\"lbl_content_after read-more__icon__more reverse_color\">icon</i>\n                    </div>\n                  </label>"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "frm_checkbox js_not_recommend",
+      "text": "",
+      "rect": {
+        "x": -13563,
+        "y": 1356,
+        "width": 13,
+        "height": 13
+      },
+      "outerHTML": "<input type=\"checkbox\" class=\"frm_checkbox js_not_recommend\" name=\"not_recommend\">"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "frm_checkbox js_rumor_refutation_url_checkbox js_field",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input type=\"checkbox\" class=\"frm_checkbox js_rumor_refutation_url_checkbox js_field\" name=\"js_rumor_refutation_url_checked\">"
+    },
+    {
+      "tag": "input",
+      "id": "checkbox12",
+      "className": "frm_checkbox js_comment js_field",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input type=\"checkbox\" class=\"frm_checkbox js_comment js_field\" checked=\"checked\" name=\"need_open_comment\" id=\"checkbox12\">"
+    },
+    {
+      "tag": "input",
+      "id": "checkbox13",
+      "className": "frm_checkbox js_chat js_field",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input type=\"checkbox\" class=\"frm_checkbox js_chat js_field\" name=\"open_fansmsg\" id=\"checkbox13\" disabled=\"\">"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "frm_checkbox js_import_to_finder_switch",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input type=\"checkbox\" class=\"frm_checkbox js_import_to_finder_switch\" name=\"import_to_finder\">"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "weui-desktop-switch__input js_auto_elect_comment",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input class=\"weui-desktop-switch__input js_auto_elect_comment\" type=\"checkbox\">"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "weui-desktop-switch__input js_auto_elect_reply",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input class=\"weui-desktop-switch__input js_auto_elect_reply\" type=\"checkbox\">"
+    },
+    {
+      "tag": "input",
+      "id": "checkbox11",
+      "className": "frm_checkbox js_comment_pay_setting",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input data-label=\" 允许未付费用户留言 \" class=\"frm_checkbox js_comment_pay_setting\" type=\"checkbox\" id=\"checkbox11\">"
+    },
+    {
+      "tag": "input",
+      "id": "",
+      "className": "weui-desktop-switch__input",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "outerHTML": "<input type=\"checkbox\" disabled=\"disabled\" class=\"weui-desktop-switch__input\">"
+    }
+  ]
+}

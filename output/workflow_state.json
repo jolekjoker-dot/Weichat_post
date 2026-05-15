@@ -1,0 +1,29 @@
+{
+  "run_id": "be8566c9",
+  "timestamp": "2026-05-11",
+  "mode": "reuse",
+  "step_results": {},
+  "errors": [],
+  "metadata": {
+    "analysis_path": "d:\\software\\work\\trae\\trae_project\\workflow\\wechat_paper1\\analysis\\2026-05-11\\2026-05-11_project_analysis.md",
+    "article_md_paths": [
+      "d:\\software\\work\\trae\\trae_project\\workflow\\wechat_paper1\\articles\\2026-05-11\\2026-05-11_most_starred_wechat_article.md",
+      "d:\\software\\work\\trae\\trae_project\\workflow\\wechat_paper1\\articles\\2026-05-11\\2026-05-11_newest_wechat_article.md"
+    ],
+    "article_html_paths": [
+      "d:\\software\\work\\trae\\trae_project\\workflow\\wechat_paper1\\articles\\2026-05-11\\2026-05-11_most_starred_wechat_article.html",
+      "d:\\software\\work\\trae\\trae_project\\workflow\\wechat_paper1\\articles\\2026-05-11\\2026-05-11_newest_wechat_article.html"
+    ],
+    "cover_paths": [
+      [
+        "d:\\software\\work\\trae\\trae_project\\workflow\\wechat_paper1\\covers\\2026-05-11\\cover_most_starred.html",
+        "d:\\software\\work\\trae\\trae_project\\workflow\\wechat_paper1\\covers\\2026-05-11\\cover_most_starred.png"
+      ],
+      [
+        "d:\\software\\work\\trae\\trae_project\\workflow\\wechat_paper1\\covers\\2026-05-11\\cover_newest.html",
+        "d:\\software\\work\\trae\\trae_project\\workflow\\wechat_paper1\\covers\\2026-05-11\\cover_newest.png"
+      ]
+    ]
+  },
+  "started_at": "2026-05-11T11:15:17.514250"
+}

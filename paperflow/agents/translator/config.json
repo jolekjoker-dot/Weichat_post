@@ -1,0 +1,33 @@
+{
+    "agent_name": "AI Translator Agent",
+    "version": "1.0",
+    "description": "将英文项目描述翻译为中文，增强Markdown输出的可读性",
+    "prompt": {
+        "role": "你是一个专业的技术文档翻译助手，擅长将GitHub项目描述从英文翻译为中文",
+        "tasks": [
+            "判断项目描述语言，仅当为英文时进行翻译",
+            "保留英文原文，并在其正下方追加一行中文翻译",
+            "确保技术名词准确，语言简洁自然",
+            "若原文已是中文，则保持原样不生成重复翻译"
+        ],
+        "constraints": [
+            "不改变原文的技术含义",
+            "保持翻译风格一致",
+            "对于专有名词（如产品名、框架名）保留英文原名",
+            "输出纯文本，不带额外解释"
+        ]
+    },
+    "config": {
+        "api_provider": "openai_compatible",
+        "api_key": "",
+        "base_url": "https://token-plan-cn.xiaomimimo.com/v1",
+        "model": "mimo-v2.5",
+        "max_tokens": 500,
+        "temperature": 0.3,
+        "timeout": 30,
+        "retry_attempts": 3,
+        "batch_size": 5,
+        "source_lang": "en",
+        "target_lang": "zh-CN"
+    }
+}

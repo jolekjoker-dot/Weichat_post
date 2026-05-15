@@ -1,0 +1,234 @@
+[
+  {
+    "tag": "textarea",
+    "id": "title",
+    "className": "frm_input js_title js_counter js_field js_article_title edui-default",
+    "name": "title",
+    "placeholder": "请在这里输入标题",
+    "value": "",
+    "text": "",
+    "visible": false,
+    "display": "block",
+    "visibility": "hidden",
+    "rect": {
+      "x": 518,
+      "y": 194,
+      "width": 578,
+      "height": 0
+    },
+    "outerHTML": "<textarea id=\"title\" type=\"text\" placeholder=\"请在这里输入标题\" class=\"frm_input js_title js_counter js_field js_article_title edui-default\" name=\"title\" max-length=\"64\" style=\"visibility: hidden; height: 0px; min-height: 0px; padding: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial;\"></textarea>",
+    "parents": [
+      {
+        "tag": "div",
+        "id": "js_title_main",
+        "className": "js_title_main appmsg_edit_item title frm_textarea_box edui-default with_counter counter_in append count",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "text": "请在这里输入标题\n            \n            \n            \n            \n            \n              \n            \n        0/64",
+        "visible": true,
+        "display": "inline-block",
+        "visibility": "visible",
+        "rect": {
+          "x": 518,
+          "y": 194,
+          "width": 578,
+          "height": 30
+        },
+        "outerHTML": "<div id=\"js_title_main\" class=\"js_title_main appmsg_edit_item title frm_textarea_box edui-default with_counter counter_in append count\" style=\"position: relative;\">\n            <label for=\"title\" class=\"tips_global placeholder_tips edui-default\" style=\"display:none\">请在这里输入标题</label>\n            <pre class=\"js_title_place edui-default\" style=\"visibility: hidden; height: 0px; min-height: 0px; padding: 0px;\"></pre>\n            <textarea id=\"title\" type=\"text\" placeholder=\"请在这里输入标题\" class=\"frm_input js_title js_counter js_field js_article_title edui-default\" name=\"title\" max-length=\"64\" style=\"visibility: hidden; height: 0px; min-height: 0px; padding: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial;\"></textarea>\n            <!-- ProseMirror 标题编辑"
+      },
+      {
+        "tag": "div",
+        "id": "edui1",
+        "className": "edui-editor edui-editor-v edui-default",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "text": "正文不能有违反公众平台协议、相关法律法规和政策内容，请重新编辑\n                    \n                        继续保存\n                        下一处\n                    \n                    关闭\n                \n            \n        \n       ",
+        "visible": true,
+        "display": "block",
+        "visibility": "visible",
+        "rect": {
+          "x": 518,
+          "y": 174,
+          "width": 578,
+          "height": 656
+        },
+        "outerHTML": "<div id=\"edui1\" class=\"edui-editor edui-editor-v edui-default\">\n        <!---todo 9.1、9.2 无自检工具 - 命中不可保存的基础词库--->\n        <div id=\"js_key_words\" class=\"page_msg mini page_msg_stickey edui-default\" style=\"display:none;\">\n            <div class=\"inner edui-default\">\n                <span class=\"msg_icon_wrp edui-default\"><i class=\"icon_msg_mini_plus warn edui-default\"></i></span>\n                <div class=\"msg_content edui-default\">\n                    <p class=\"edui-default\">正文不能有违反公众平台协议、相关法律法规和政策内容，<br class=\"edui-default\">请重新编辑</p>\n                    <span class=\"msg_extend edui-default\">\n                        <a class=\"msg_extend__item edui-default\" href=\"javascript:;\" id=\"js_continue_save\" style=\"display:none;\">继续保存</a>\n                        <a class=\"msg_extend__item edui-defaul"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "edui-default",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "text": "正文不能有违反公众平台协议、相关法律法规和政策内容，请重新编辑\n                    \n                        继续保存\n                        下一处\n                    \n                    关闭\n                \n            \n        \n       ",
+        "visible": true,
+        "display": "block",
+        "visibility": "visible",
+        "rect": {
+          "x": 518,
+          "y": 174,
+          "width": 578,
+          "height": 656
+        },
+        "outerHTML": "<div class=\"edui-default\">\n    <div id=\"edui1\" class=\"edui-editor edui-editor-v edui-default\">\n        <!---todo 9.1、9.2 无自检工具 - 命中不可保存的基础词库--->\n        <div id=\"js_key_words\" class=\"page_msg mini page_msg_stickey edui-default\" style=\"display:none;\">\n            <div class=\"inner edui-default\">\n                <span class=\"msg_icon_wrp edui-default\"><i class=\"icon_msg_mini_plus warn edui-default\"></i></span>\n                <div class=\"msg_content edui-default\">\n                    <p class=\"edui-default\">正文不能有违反公众平台协议、相关法律法规和政策内容，<br class=\"edui-default\">请重新编辑</p>\n                    <span class=\"msg_extend edui-default\">\n                        <a class=\"msg_extend__item edui-default\" href=\"javascript:;\" id=\"js_continue_save\" style=\"display:none;\">继续保存</a>\n                        <a clas"
+      },
+      {
+        "tag": "div",
+        "id": "js_editor",
+        "className": "edui_editor_wrp edui-default",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "text": "正文不能有违反公众平台协议、相关法律法规和政策内容，请重新编辑\n                    \n                        继续保存\n                        下一处\n                    \n                    关闭\n                \n            \n        \n       ",
+        "visible": true,
+        "display": "block",
+        "visibility": "visible",
+        "rect": {
+          "x": 518,
+          "y": 174,
+          "width": 578,
+          "height": 656
+        },
+        "outerHTML": "<div id=\"js_editor\" class=\"edui_editor_wrp edui-default\"><div class=\"edui-default\">\n    <div id=\"edui1\" class=\"edui-editor edui-editor-v edui-default\">\n        <!---todo 9.1、9.2 无自检工具 - 命中不可保存的基础词库--->\n        <div id=\"js_key_words\" class=\"page_msg mini page_msg_stickey edui-default\" style=\"display:none;\">\n            <div class=\"inner edui-default\">\n                <span class=\"msg_icon_wrp edui-default\"><i class=\"icon_msg_mini_plus warn edui-default\"></i></span>\n                <div class=\"msg_content edui-default\">\n                    <p class=\"edui-default\">正文不能有违反公众平台协议、相关法律法规和政策内容，<br class=\"edui-default\">请重新编辑</p>\n                    <span class=\"msg_extend edui-default\">\n                        <a class=\"msg_extend__item edui-default\" href=\"javascript:;\" id=\"js_continue_save\" style"
+      },
+      {
+        "tag": "div",
+        "id": "js_ueditor",
+        "className": "appmsg_edit_item content_edit",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "text": "正文\n\n            \n              \n              取消\n            \n          \n          \n          \n    \n        \n        \n            \n                \n                \n                    正文不能有违反公众平台协议、相",
+        "visible": true,
+        "display": "block",
+        "visibility": "visible",
+        "rect": {
+          "x": 518,
+          "y": 174,
+          "width": 578,
+          "height": 656
+        },
+        "outerHTML": "<div id=\"js_ueditor\" class=\"appmsg_edit_item content_edit\">\n          <label for=\"\" class=\"frm_label\" style=\"display:none;\">\n            <strong class=\"title\">正文</strong>\n\n            <p class=\"tips l\">\n              <em id=\"js_auto_tips\"></em>\n              <a id=\"js_cancle\" style=\"display:none;\" href=\"javascript:void(0);\" onclick=\"return false;\">取消</a>\n            </p>\n          </label>\n          <!-- <div class=\"frm_msg fail js_catch_tips\" style=\"display:none;\">有5张图片粘贴失败</div>\n          <div class=\"frm_msg fail js_content_error\" style=\"display:none;\">正文不能为空且长度不能超过20000字</div> -->\n          <div id=\"js_editor\" class=\"edui_editor_wrp edui-default\"><div class=\"edui-default\">\n    <div id=\"edui1\" class=\"edui-editor edui-editor-v edui-default\">\n        <!---todo 9.1、9.2 无自检工具 - 命中不可保存的基础词库--"
+      }
+    ]
+  },
+  {
+    "tag": "input",
+    "id": "",
+    "className": "original_primary_tips_input js_reprint_recommend_title edui-default",
+    "name": "reprint_recommend_title",
+    "placeholder": "编者荐语：",
+    "value": "",
+    "text": "",
+    "visible": false,
+    "display": "inline-block",
+    "visibility": "visible",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "outerHTML": "<input type=\"text\" placeholder=\"编者荐语：\" class=\"original_primary_tips_input js_reprint_recommend_title edui-default\" name=\"reprint_recommend_title\">",
+    "parents": [
+      {
+        "tag": "div",
+        "id": "",
+        "className": "original_primary_tips_input_wrp edui-default",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "text": "编者荐语：\n                  \n                  \n                    0/10",
+        "visible": false,
+        "display": "block",
+        "visibility": "visible",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "outerHTML": "<div class=\"original_primary_tips_input_wrp edui-default\">\n                  <div class=\"original_primary_tips_input_placeholder tips_global edui-default\" style=\"display: none;\">编者荐语：</div>\n                  <input type=\"text\" placeholder=\"编者荐语：\" class=\"original_primary_tips_input js_reprint_recommend_title edui-default\" name=\"reprint_recommend_title\">\n                  <span class=\"original_primary_tips_counter edui-default\">\n                    <em class=\"weui-desktop-form__counter edui-default\"><span class=\"js_reprint_recommend_title_len edui-default\">0</span>/10</em>\n                  </span>\n                </div>"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "original_primary_tips edui-default",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "text": "编者荐语：\n                  \n                  \n                    0/10\n                  \n                \n\n                \n                  说说你推荐文章的理由\n                  \n                  \n          ",
+        "visible": false,
+        "display": "block",
+        "visibility": "visible",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "outerHTML": "<div class=\"original_primary_tips edui-default\">\n                <div class=\"original_primary_tips_input_wrp edui-default\">\n                  <div class=\"original_primary_tips_input_placeholder tips_global edui-default\" style=\"display: none;\">编者荐语：</div>\n                  <input type=\"text\" placeholder=\"编者荐语：\" class=\"original_primary_tips_input js_reprint_recommend_title edui-default\" name=\"reprint_recommend_title\">\n                  <span class=\"original_primary_tips_counter edui-default\">\n                    <em class=\"weui-desktop-form__counter edui-default\"><span class=\"js_reprint_recommend_title_len edui-default\">0</span>/10</em>\n                  </span>\n                </div>\n\n                <div class=\"original_primary_tips_input_wrp edui-default\">\n                  <div class=\"or"
+      },
+      {
+        "tag": "div",
+        "id": "js_reprint_source",
+        "className": "original_area_primary edui-default",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "text": "编者荐语：\n                  \n                  \n                    0/10\n                  \n                \n\n                \n                  说说你推荐文章的理由\n                  \n                  \n          ",
+        "visible": false,
+        "display": "none",
+        "visibility": "visible",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "outerHTML": "<div id=\"js_reprint_source\" style=\"display: none;\" class=\"original_area_primary edui-default\">\n              <!-- 推荐语 -->\n              <div class=\"original_primary_tips edui-default\">\n                <div class=\"original_primary_tips_input_wrp edui-default\">\n                  <div class=\"original_primary_tips_input_placeholder tips_global edui-default\" style=\"display: none;\">编者荐语：</div>\n                  <input type=\"text\" placeholder=\"编者荐语：\" class=\"original_primary_tips_input js_reprint_recommend_title edui-default\" name=\"reprint_recommend_title\">\n                  <span class=\"original_primary_tips_counter edui-default\">\n                    <em class=\"weui-desktop-form__counter edui-default\"><span class=\"js_reprint_recommend_title_len edui-default\">0</span>/10</em>\n                  </s"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "js_editor_area editor_area edui-default",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "text": "查看失败内容 关闭\n            \n            \n            \n                \n                    \n                    \n                        \n                            \n                        \n             ",
+        "visible": true,
+        "display": "block",
+        "visibility": "visible",
+        "rect": {
+          "x": 518,
+          "y": 266,
+          "width": 578,
+          "height": 564
+        },
+        "outerHTML": "<div class=\"js_editor_area editor_area edui-default\"><div class=\"page_msg mini with_closed js_catch_tips\" style=\"width: 0px; top: 0px; z-index: 0; display: none;\"><div class=\"inner\"><span class=\"msg_icon_wrp\" style=\"margin-top: 5px;\"><i class=\"icon_msg_mini_plus info\"></i></span> <div class=\"msg_content\"><p><!----></p></div></div> <p class=\"msg_right_btns\"><span>查看失败内容</span></p> <span class=\"msg_closed\">关闭</span></div>\n            <div class=\"split_line edui-default\"></div>\n            <!-- 正文报错 -->\n            <div class=\"page_msg mini with_closed js_catch_tips edui-default\" style=\"display:none;\">\n                <div class=\"inner edui-default\">\n                    <span class=\"msg_icon_wrp edui-default\" style=\"margin-top: 5px;\"><i class=\"icon_msg_mini_plus info edui-default\"></i></span>"
+      },
+      {
+        "tag": "div",
+        "id": "edui1",
+        "className": "edui-editor edui-editor-v edui-default",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "text": "正文不能有违反公众平台协议、相关法律法规和政策内容，请重新编辑\n                    \n                        继续保存\n                        下一处\n                    \n                    关闭\n                \n            \n        \n       ",
+        "visible": true,
+        "display": "block",
+        "visibility": "visible",
+        "rect": {
+          "x": 518,
+          "y": 174,
+          "width": 578,
+          "height": 656
+        },
+        "outerHTML": "<div id=\"edui1\" class=\"edui-editor edui-editor-v edui-default\">\n        <!---todo 9.1、9.2 无自检工具 - 命中不可保存的基础词库--->\n        <div id=\"js_key_words\" class=\"page_msg mini page_msg_stickey edui-default\" style=\"display:none;\">\n            <div class=\"inner edui-default\">\n                <span class=\"msg_icon_wrp edui-default\"><i class=\"icon_msg_mini_plus warn edui-default\"></i></span>\n                <div class=\"msg_content edui-default\">\n                    <p class=\"edui-default\">正文不能有违反公众平台协议、相关法律法规和政策内容，<br class=\"edui-default\">请重新编辑</p>\n                    <span class=\"msg_extend edui-default\">\n                        <a class=\"msg_extend__item edui-default\" href=\"javascript:;\" id=\"js_continue_save\" style=\"display:none;\">继续保存</a>\n                        <a class=\"msg_extend__item edui-defaul"
+      }
+    ]
+  }
+]

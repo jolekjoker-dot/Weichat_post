@@ -1,0 +1,853 @@
+{
+  "cover_related": [
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "weui-desktop-head",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图 视频 音频 音频",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1394,
+        "h": 54
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "weui-desktop-head__inner js_header_inner",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图 视频 音频 音频",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1394,
+        "h": 54
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "weui-desktop-layout",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图 视频 音频 音频",
+      "rect": {
+        "x": 30,
+        "y": 0,
+        "w": 1334,
+        "h": 54
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "media_header_wrap js_header_wrap",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图 视频 音频 音频",
+      "rect": {
+        "x": 30,
+        "y": 0,
+        "w": 1334,
+        "h": 45
+      }
+    },
+    {
+      "tag": "div",
+      "id": "js_media_list_box",
+      "cl": "media_list_box",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图 视频 音频 音频",
+      "rect": {
+        "x": 419,
+        "y": 9,
+        "w": 771,
+        "h": 36
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "media_list_box_inner",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图 视频 音频 音频",
+      "rect": {
+        "x": 419,
+        "y": 9,
+        "w": 771,
+        "h": 36
+      }
+    },
+    {
+      "tag": "ul",
+      "id": "js_media_list",
+      "cl": "tpl_list",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图 视频 音频 音频",
+      "rect": {
+        "x": 429,
+        "y": 9,
+        "w": 164,
+        "h": 36
+      }
+    },
+    {
+      "tag": "li",
+      "id": "js_editor_insertimage",
+      "cl": "tpl_item tpl_item_dropdown jsInsertIcon img",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图",
+      "rect": {
+        "x": 429,
+        "y": 9,
+        "w": 52,
+        "h": 36
+      }
+    },
+    {
+      "tag": "span",
+      "id": "",
+      "cl": "",
+      "txt": "图片",
+      "rect": {
+        "x": 437,
+        "y": 18,
+        "w": 28,
+        "h": 18
+      }
+    },
+    {
+      "tag": "img",
+      "id": "",
+      "cl": "weui-desktop-account__thumb",
+      "txt": "",
+      "rect": {
+        "x": 1334,
+        "y": 12,
+        "w": 30,
+        "h": 30
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "appmsg multi has_first_cover editing",
+      "txt": "标题",
+      "rect": {
+        "x": 30,
+        "y": 170,
+        "w": 374,
+        "h": 161
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "card_appmsg_thumb js_appmsg_thumb_new",
+      "txt": "",
+      "rect": {
+        "x": 32,
+        "y": 172,
+        "w": 371,
+        "h": 158
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "appmsg_editor",
+      "txt": "图片不能为空 关闭 \n\n\n        \n        \n        \n        \n\n",
+      "rect": {
+        "x": 578,
+        "y": 160,
+        "w": 578,
+        "h": 1218
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "appmsg_editor_inner",
+      "txt": "图片不能为空 关闭 \n\n\n        \n        \n        \n        \n\n",
+      "rect": {
+        "x": 578,
+        "y": 160,
+        "w": 578,
+        "h": 1218
+      }
+    },
+    {
+      "tag": "div",
+      "id": "appmsg_content",
+      "cl": "",
+      "txt": "图片不能为空 关闭 \n\n\n        \n        \n        \n        \n\n",
+      "rect": {
+        "x": 578,
+        "y": 160,
+        "w": 578,
+        "h": 670
+      }
+    },
+    {
+      "tag": "div",
+      "id": "js_content_top",
+      "cl": "appmsg_edit_item",
+      "txt": "图片不能为空 关闭",
+      "rect": {
+        "x": 578,
+        "y": 160,
+        "w": 578,
+        "h": 14
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "edui-for-imagenone",
+      "txt": "",
+      "rect": {
+        "x": 1127,
+        "y": 66,
+        "w": 32,
+        "h": 22
+      }
+    },
+    {
+      "tag": "div",
+      "id": "article_setting_area",
+      "cl": "appsmg-editor__after-area",
+      "txt": "封面和摘要\n                  \n                \n        ",
+      "rect": {
+        "x": 578,
+        "y": 830,
+        "w": 578,
+        "h": 548
+      }
+    },
+    {
+      "tag": "div",
+      "id": "js_cover_description_area",
+      "cl": "appmsg-editor__setting-group setting-group__cover_area",
+      "txt": "封面和摘要\n                  \n                \n        ",
+      "rect": {
+        "x": 578,
+        "y": 871,
+        "w": 578,
+        "h": 102
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "setting-group__content setting-group__content_main",
+      "txt": "拖拽或选择封面\n                          默认首图为封面\n        ",
+      "rect": {
+        "x": 578,
+        "y": 871,
+        "w": 578,
+        "h": 102
+      }
+    },
+    {
+      "tag": "div",
+      "id": "js_cover_area",
+      "cl": "setting-group__cover setting-group__cover_primary",
+      "txt": "拖拽或选择封面\n                          默认首图为封面\n        ",
+      "rect": {
+        "x": 578,
+        "y": 871,
+        "w": 237,
+        "h": 102
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "select-cover__btn js_cover_btn_area select-cover__mask",
+      "txt": "拖拽或选择封面\n                          默认首图为封面",
+      "rect": {
+        "x": 579,
+        "y": 872,
+        "w": 235,
+        "h": 100
+      }
+    },
+    {
+      "tag": "i",
+      "id": "",
+      "cl": "icon20_common add_cover",
+      "txt": "",
+      "rect": {
+        "x": 687,
+        "y": 901,
+        "w": 20,
+        "h": 20
+      }
+    },
+    {
+      "tag": "span",
+      "id": "",
+      "cl": "btn-text js_share_type_none_image",
+      "txt": "拖拽或选择封面",
+      "rect": {
+        "x": 579,
+        "y": 917,
+        "w": 235,
+        "h": 30
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "select-cover__loading__mask js_cover_loading",
+      "txt": "",
+      "rect": {
+        "x": 579,
+        "y": 872,
+        "w": 235,
+        "h": 100
+      }
+    },
+    {
+      "tag": "i",
+      "id": "",
+      "cl": "select-cover__loading weui-desktop-loading",
+      "txt": "",
+      "rect": {
+        "x": 684,
+        "y": 909,
+        "w": 26,
+        "h": 26
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "cover_drop_inner_wrp setting_group__cover_primary",
+      "txt": "拖拽图片至此区域\n                          \n              ",
+      "rect": {
+        "x": 579,
+        "y": 972,
+        "w": 235,
+        "h": 0
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "select-cover_outer_drop",
+      "txt": "拖拽图片至此区域",
+      "rect": {
+        "x": 579,
+        "y": 872,
+        "w": 235,
+        "h": 100
+      }
+    },
+    {
+      "tag": "i",
+      "id": "",
+      "cl": "icon20_common drop_cover",
+      "txt": "",
+      "rect": {
+        "x": 687,
+        "y": 895,
+        "w": 20,
+        "h": 20
+      }
+    },
+    {
+      "tag": "span",
+      "id": "",
+      "cl": "btn-text",
+      "txt": "拖拽图片至此区域",
+      "rect": {
+        "x": 580,
+        "y": 911,
+        "w": 233,
+        "h": 32
+      }
+    }
+  ],
+  "top_area": [
+    {
+      "tag": "html",
+      "id": "",
+      "cl": "",
+      "txt": "body {transition: opacity ease-in 0.2s; } \nbody[unresolved] ",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1394,
+        "h": 1480
+      }
+    },
+    {
+      "tag": "body",
+      "id": "",
+      "cl": "zh_CN weui-desktop-page_simple page_appmsg_new weui-desktop-",
+      "txt": "//上报测速 --css加载完成点\n  window._points&&(window._points[1]=+new ",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1394,
+        "h": 1480
+      }
+    },
+    {
+      "tag": "div",
+      "id": "header",
+      "cl": "mp-head",
+      "txt": "//上报测速 --css加载完成点\n  window._points&&(window._points[1]=+new ",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1394,
+        "h": 100
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "weui-desktop-head",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图 视频 音频 音频 音乐 超链接  小",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1394,
+        "h": 54
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "weui-desktop-head__inner js_header_inner",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图 视频 音频 音频 音乐 超链接  小",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1394,
+        "h": 54
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "weui-desktop-layout",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图 视频 音频 音频 音乐 超链接  小",
+      "rect": {
+        "x": 30,
+        "y": 0,
+        "w": 1334,
+        "h": 54
+      }
+    },
+    {
+      "tag": "h1",
+      "id": "",
+      "cl": "weui-desktop-logo",
+      "txt": "",
+      "rect": {
+        "x": 30,
+        "y": 0,
+        "w": 116,
+        "h": 44
+      }
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "cl": "weui-desktop-logo__inner",
+      "txt": "",
+      "rect": {
+        "x": 30,
+        "y": 12,
+        "w": 116,
+        "h": 32
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "media_header_wrap js_header_wrap",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图 视频 音频 音频 音乐 超链接  小",
+      "rect": {
+        "x": 30,
+        "y": 0,
+        "w": 1334,
+        "h": 45
+      }
+    },
+    {
+      "tag": "div",
+      "id": "js_media_list_box",
+      "cl": "media_list_box",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图 视频 音频 音频 音乐 超链接  小",
+      "rect": {
+        "x": 419,
+        "y": 9,
+        "w": 771,
+        "h": 36
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "media_list_box_inner",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图 视频 音频 音频 音乐 超链接  小",
+      "rect": {
+        "x": 419,
+        "y": 9,
+        "w": 771,
+        "h": 36
+      }
+    },
+    {
+      "tag": "ul",
+      "id": "js_media_list",
+      "cl": "tpl_list",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图 视频 音频 音频 音乐",
+      "rect": {
+        "x": 429,
+        "y": 9,
+        "w": 164,
+        "h": 36
+      }
+    },
+    {
+      "tag": "li",
+      "id": "js_editor_insertimage",
+      "cl": "tpl_item tpl_item_dropdown jsInsertIcon img",
+      "txt": "图片 \n      本地上传\n       从图片库选择 微信扫码上传 AI 配图",
+      "rect": {
+        "x": 429,
+        "y": 9,
+        "w": 52,
+        "h": 36
+      }
+    },
+    {
+      "tag": "li",
+      "id": "js_editor_insertvideo",
+      "cl": "tpl_item jsInsertIcon video",
+      "txt": "视频",
+      "rect": {
+        "x": 485,
+        "y": 9,
+        "w": 52,
+        "h": 36
+      }
+    },
+    {
+      "tag": "li",
+      "id": "audio_music_plugin_btn",
+      "cl": "tpl_item tpl_item_dropdown jsInsertIcon audio",
+      "txt": "音频 音频 音乐",
+      "rect": {
+        "x": 541,
+        "y": 9,
+        "w": 52,
+        "h": 36
+      }
+    },
+    {
+      "tag": "ul",
+      "id": "js_plugins_list",
+      "cl": "tpl_list",
+      "txt": "超链接  小程序  模板  投票  搜索  地理位置  视频号  账号名片    问答 礼物 收入变现 广告程序化广告互",
+      "rect": {
+        "x": 617,
+        "y": 9,
+        "w": 562,
+        "h": 36
+      }
+    },
+    {
+      "tag": "li",
+      "id": "js_editor_insertlink",
+      "cl": "tpl_item",
+      "txt": "超链接",
+      "rect": {
+        "x": 617,
+        "y": 9,
+        "w": 66,
+        "h": 36
+      }
+    },
+    {
+      "tag": "span",
+      "id": "",
+      "cl": "",
+      "txt": "超链接",
+      "rect": {
+        "x": 629,
+        "y": 18,
+        "w": 42,
+        "h": 18
+      }
+    },
+    {
+      "tag": "li",
+      "id": "js_editor_insertweapp",
+      "cl": "tpl_item",
+      "txt": "小程序",
+      "rect": {
+        "x": 683,
+        "y": 9,
+        "w": 66,
+        "h": 36
+      }
+    },
+    {
+      "tag": "span",
+      "id": "",
+      "cl": "",
+      "txt": "小程序",
+      "rect": {
+        "x": 695,
+        "y": 18,
+        "w": 42,
+        "h": 18
+      }
+    },
+    {
+      "tag": "li",
+      "id": "js_editor_inserttemplate",
+      "cl": "tpl_item",
+      "txt": "模板",
+      "rect": {
+        "x": 749,
+        "y": 9,
+        "w": 52,
+        "h": 36
+      }
+    },
+    {
+      "tag": "li",
+      "id": "js_editor_insertvote",
+      "cl": "tpl_item",
+      "txt": "投票",
+      "rect": {
+        "x": 801,
+        "y": 9,
+        "w": 52,
+        "h": 36
+      }
+    },
+    {
+      "tag": "li",
+      "id": "js_editor_insertsearch",
+      "cl": "tpl_item",
+      "txt": "搜索",
+      "rect": {
+        "x": 853,
+        "y": 9,
+        "w": 52,
+        "h": 36
+      }
+    },
+    {
+      "tag": "li",
+      "id": "editor_poi",
+      "cl": "tpl_item",
+      "txt": "地理位置",
+      "rect": {
+        "x": 905,
+        "y": 9,
+        "w": 80,
+        "h": 36
+      }
+    },
+    {
+      "tag": "span",
+      "id": "",
+      "cl": "",
+      "txt": "地理位置",
+      "rect": {
+        "x": 917,
+        "y": 18,
+        "w": 56,
+        "h": 18
+      }
+    },
+    {
+      "tag": "li",
+      "id": "js_editor_insertVideoSnap",
+      "cl": "tpl_item",
+      "txt": "视频号",
+      "rect": {
+        "x": 985,
+        "y": 9,
+        "w": 66,
+        "h": 36
+      }
+    },
+    {
+      "tag": "span",
+      "id": "",
+      "cl": "",
+      "txt": "视频号",
+      "rect": {
+        "x": 997,
+        "y": 18,
+        "w": 42,
+        "h": 18
+      }
+    },
+    {
+      "tag": "li",
+      "id": "js_editor_insertProfile",
+      "cl": "tpl_item",
+      "txt": "账号名片",
+      "rect": {
+        "x": 1051,
+        "y": 9,
+        "w": 80,
+        "h": 36
+      }
+    },
+    {
+      "tag": "span",
+      "id": "",
+      "cl": "",
+      "txt": "账号名片",
+      "rect": {
+        "x": 1063,
+        "y": 18,
+        "w": 56,
+        "h": 18
+      }
+    },
+    {
+      "tag": "li",
+      "id": "editor_showmore",
+      "cl": "tpl_item tpl_item_dropdown jsInsertIcon more",
+      "txt": "问答 礼物 收入变现 广告程序化广告互选广告带货小店返佣商品小程序返佣商品短剧小游戏微信小店小店商品小店一起买小店商品合",
+      "rect": {
+        "x": 1135,
+        "y": 9,
+        "w": 44,
+        "h": 36
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "media_header_account js_header_account",
+      "txt": "导入\n    文档导入                                                 ",
+      "rect": {
+        "x": 1189,
+        "y": 9,
+        "w": 175,
+        "h": 36
+      }
+    },
+    {
+      "tag": "ul",
+      "id": "js_media_extra_list",
+      "cl": "media_extra_list",
+      "txt": "导入\n    文档导入",
+      "rect": {
+        "x": 1189,
+        "y": 9,
+        "w": 56,
+        "h": 36
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "media_extra_inner",
+      "txt": "导入\n    文档导入",
+      "rect": {
+        "x": 1189,
+        "y": 9,
+        "w": 56,
+        "h": 36
+      }
+    },
+    {
+      "tag": "li",
+      "id": "js_import_file",
+      "cl": "media_extra_item import_file",
+      "txt": "导入\n    文档导入",
+      "rect": {
+        "x": 1189,
+        "y": 9,
+        "w": 56,
+        "h": 36
+      }
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "cl": "weui-desktop-tooltip weui-desktop-tooltip__up-center",
+      "txt": "文档导入",
+      "rect": {
+        "x": 1185,
+        "y": 55,
+        "w": 64,
+        "h": 24
+      }
+    },
+    {
+      "tag": "div",
+      "id": "js_header_extra",
+      "cl": "weui-desktop-layout__extra tpl_header_extra",
+      "txt": "小J开发笔记                                                      ",
+      "rect": {
+        "x": 1334,
+        "y": 9,
+        "w": 30,
+        "h": 32
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "weui-desktop-account",
+      "txt": "小J开发笔记                                                      ",
+      "rect": {
+        "x": 1334,
+        "y": 9,
+        "w": 30,
+        "h": 32
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cl": "weui-desktop-operation-group weui-desktop-account__opr",
+      "txt": "小J开发笔记                                                      ",
+      "rect": {
+        "x": 1334,
+        "y": 9,
+        "w": 30,
+        "h": 32
+      }
+    },
+    {
+      "tag": "span",
+      "id": "js_btn_account_opr",
+      "cl": "weui-desktop-operation-group_default",
+      "txt": "",
+      "rect": {
+        "x": 1334,
+        "y": 9,
+        "w": 30,
+        "h": 32
+      }
+    },
+    {
+      "tag": "img",
+      "id": "",
+      "cl": "weui-desktop-account__thumb",
+      "txt": "",
+      "rect": {
+        "x": 1334,
+        "y": 12,
+        "w": 30,
+        "h": 30
+      }
+    }
+  ],
+  "file_inputs": [
+    {
+      "id": "",
+      "name": "file",
+      "cl": ""
+    }
+  ]
+}

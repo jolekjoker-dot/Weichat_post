@@ -1,0 +1,18 @@
+{
+    "agent_name": "WeChat Publisher (Browser Auto)",
+    "version": "1.0",
+    "description": "浏览器半自动发布：Playwright 打开微信后台，填标题/作者/内容/图片，保存草稿",
+    "config": {
+        "author": "小J学agent",
+        "cookie_file": "output/wechat_cookies.json",
+        "login_timeout_seconds": 120,
+        "upload_timeout_seconds": 10,
+        "headless": false,
+        "original_enabled": true,
+        "creation_source": "个人观点，仅供参考",
+        "collections": {
+            "最多星": "一段话看懂最受关注的项目",
+            "最新": "一段话看懂最新涌现的项目"
+        }
+    }
+}

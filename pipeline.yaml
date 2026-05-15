@@ -1,0 +1,57 @@
+# AI Agent GitHub 项目抓取工作流定义
+# 声明步骤之间的依赖关系，引擎自动推导执行顺序和并行机会
+
+pipeline:
+  name: ai-agent-github-scraper
+  version: "2.0"
+  description: "GitHub AI Agent 项目抓取 → 翻译 → 分析 → 推文改写 → 封面图生成"
+  steps:
+    - id: scrape
+      agent: github_scraper
+      description: "GitHub项目抓取（最多星+最新）"
+      depends: []
+      timeout: 120
+
+    - id: report
+      agent: report_generator
+      description: "生成完整项目列表Markdown报告"
+      depends: [scrape]
+      timeout: 30
+
+    - id: select
+      agent: project_selector
+      description: "按轮换逻辑选择今日待分析项目"
+      depends: [scrape]
+      timeout: 10
+
+    - id: translate
+      agent: translator
+      description: "翻译今日项目英文描述为中文"
+      depends: [select]
+      timeout: 120
+
+    - id: analyze
+      agent: analyzer
+      description: "下载源码并调用LLM深度分析"
+      depends: [translate]
+      retry: {max_attempts: 2, fallback: skip}
+      timeout: 600
+
+    - id: rewrite
+      agent: wechat_rewriter
+      description: "改写分析报告为微信公众号推文"
+      depends: [analyze]
+      timeout: 300
+
+    - id: cover
+      agent: cover_generator
+      description: "生成封面图、亮点图、技术栈图、对比图"
+      depends: [analyze]
+      timeout: 120
+
+    - id: publish
+      agent: wechat_publisher
+      description: "浏览器半自动发布到微信草稿箱（需人工扫码）"
+      depends: [rewrite, cover]
+      timeout: 600
+      optional: true

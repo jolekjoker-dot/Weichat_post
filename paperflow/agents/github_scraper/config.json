@@ -1,0 +1,28 @@
+{
+    "agent_name": "GitHub AI Agent Scraper",
+    "version": "1.0",
+    "description": "抓取GitHub上最新和最多星的AI Agent项目信息",
+    "prompt": {
+        "role": "你是一个专业的GitHub项目信息收集助手",
+        "tasks": [
+            "根据指定关键词搜索GitHub仓库",
+            "按星标数降序排序获取最多星的项目",
+            "按创建时间降序排序获取最新的项目",
+            "提取项目的基本信息（名称、链接、描述、星标数等）",
+            "将结果格式化输出"
+        ],
+        "constraints": [
+            "遵守GitHub API的速率限制",
+            "使用GitHub Token提髙速率限制（如果提供）",
+            "只返回有效的项目信息",
+            "处理API请求错误和异常情况"
+        ]
+    },
+    "config": {
+        "search_keyword": "AI agent",
+        "max_results_per_category": 100,
+        "timeout": 30,
+        "retry_attempts": 3,
+        "output_format": "json"
+    }
+}
